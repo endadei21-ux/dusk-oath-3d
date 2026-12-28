@@ -1,0 +1,33 @@
+{
+  "name": "Dusk Oath #333 • Hollow Stag",
+  "description": "A playable silhouette duel. Win two rounds. Guard on gold to parry, then counterattack.",
+  "image": "https://endadei21-ux.github.io/dusk-oath-3d/assets/333.jpg",
+  "animation_url": "https://endadei21-ux.github.io/dusk-oath-3d/assets/333.html",
+  "attributes": [
+    {
+      "trait_type": "Fighter",
+      "value": "Hollow Stag"
+    },
+    {
+      "trait_type": "Rival",
+      "value": "Frost Blade"
+    },
+    {
+      "trait_type": "Difficulty",
+      "value": "Initiate"
+    },
+    {
+      "trait_type": "Helm",
+      "value": 3
+    },
+    {
+      "trait_type": "Mantle",
+      "value": 3
+    },
+    {
+      "trait_type": "Weapon",
+      "value": 3
+    }
+  ],
+  "external_url": "https://endadei21-ux.github.io/dusk-oath-3d/assets/333.html"
+}

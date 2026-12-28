@@ -1,0 +1,33 @@
+{
+  "name": "Dusk Oath #323 • Hollow Orchid",
+  "description": "A playable silhouette duel. Win two rounds. Guard on gold to parry, then counterattack.",
+  "image": "https://endadei21-ux.github.io/dusk-oath-3d/assets/323.jpg",
+  "animation_url": "https://endadei21-ux.github.io/dusk-oath-3d/assets/323.html",
+  "attributes": [
+    {
+      "trait_type": "Fighter",
+      "value": "Hollow Orchid"
+    },
+    {
+      "trait_type": "Rival",
+      "value": "Frost Raven"
+    },
+    {
+      "trait_type": "Difficulty",
+      "value": "Initiate"
+    },
+    {
+      "trait_type": "Helm",
+      "value": 3
+    },
+    {
+      "trait_type": "Mantle",
+      "value": 2
+    },
+    {
+      "trait_type": "Weapon",
+      "value": 3
+    }
+  ],
+  "external_url": "https://endadei21-ux.github.io/dusk-oath-3d/assets/323.html"
+}

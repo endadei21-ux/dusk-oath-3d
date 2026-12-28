@@ -1,0 +1,33 @@
+{
+  "name": "Dusk Oath #518 • Dawn Heron",
+  "description": "A playable silhouette duel. Win two rounds. Guard on gold to parry, then counterattack.",
+  "image": "https://endadei21-ux.github.io/dusk-oath-3d/assets/518.jpg",
+  "animation_url": "https://endadei21-ux.github.io/dusk-oath-3d/assets/518.html",
+  "attributes": [
+    {
+      "trait_type": "Fighter",
+      "value": "Dawn Heron"
+    },
+    {
+      "trait_type": "Rival",
+      "value": "Iron Bear"
+    },
+    {
+      "trait_type": "Difficulty",
+      "value": "Initiate"
+    },
+    {
+      "trait_type": "Helm",
+      "value": 8
+    },
+    {
+      "trait_type": "Mantle",
+      "value": 1
+    },
+    {
+      "trait_type": "Weapon",
+      "value": 5
+    }
+  ],
+  "external_url": "https://endadei21-ux.github.io/dusk-oath-3d/assets/518.html"
+}

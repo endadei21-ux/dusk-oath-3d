@@ -1,0 +1,33 @@
+{
+  "name": "Dusk Oath #855 • White Dragon",
+  "description": "A playable silhouette duel. Win two rounds. Guard on gold to parry, then counterattack.",
+  "image": "https://endadei21-ux.github.io/dusk-oath-3d/assets/855.jpg",
+  "animation_url": "https://endadei21-ux.github.io/dusk-oath-3d/assets/855.html",
+  "attributes": [
+    {
+      "trait_type": "Fighter",
+      "value": "White Dragon"
+    },
+    {
+      "trait_type": "Rival",
+      "value": "Lunar Orchid"
+    },
+    {
+      "trait_type": "Difficulty",
+      "value": "Elite"
+    },
+    {
+      "trait_type": "Helm",
+      "value": 5
+    },
+    {
+      "trait_type": "Mantle",
+      "value": 5
+    },
+    {
+      "trait_type": "Weapon",
+      "value": 8
+    }
+  ],
+  "external_url": "https://endadei21-ux.github.io/dusk-oath-3d/assets/855.html"
+}

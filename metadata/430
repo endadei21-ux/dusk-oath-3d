@@ -1,0 +1,33 @@
+{
+  "name": "Dusk Oath #430 • Amber Tide",
+  "description": "A playable silhouette duel. Win two rounds. Guard on gold to parry, then counterattack.",
+  "image": "https://endadei21-ux.github.io/dusk-oath-3d/assets/430.jpg",
+  "animation_url": "https://endadei21-ux.github.io/dusk-oath-3d/assets/430.html",
+  "attributes": [
+    {
+      "trait_type": "Fighter",
+      "value": "Amber Tide"
+    },
+    {
+      "trait_type": "Rival",
+      "value": "Silver Seal"
+    },
+    {
+      "trait_type": "Difficulty",
+      "value": "Initiate"
+    },
+    {
+      "trait_type": "Helm",
+      "value": 0
+    },
+    {
+      "trait_type": "Mantle",
+      "value": 3
+    },
+    {
+      "trait_type": "Weapon",
+      "value": 4
+    }
+  ],
+  "external_url": "https://endadei21-ux.github.io/dusk-oath-3d/assets/430.html"
+}

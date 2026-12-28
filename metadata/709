@@ -1,0 +1,33 @@
+{
+  "name": "Dusk Oath #709 • Copper Tide",
+  "description": "A playable silhouette duel. Win two rounds. Guard on gold to parry, then counterattack.",
+  "image": "https://endadei21-ux.github.io/dusk-oath-3d/assets/709.jpg",
+  "animation_url": "https://endadei21-ux.github.io/dusk-oath-3d/assets/709.html",
+  "attributes": [
+    {
+      "trait_type": "Fighter",
+      "value": "Copper Tide"
+    },
+    {
+      "trait_type": "Rival",
+      "value": "Ash Heron"
+    },
+    {
+      "trait_type": "Difficulty",
+      "value": "Elite"
+    },
+    {
+      "trait_type": "Helm",
+      "value": 9
+    },
+    {
+      "trait_type": "Mantle",
+      "value": 0
+    },
+    {
+      "trait_type": "Weapon",
+      "value": 7
+    }
+  ],
+  "external_url": "https://endadei21-ux.github.io/dusk-oath-3d/assets/709.html"
+}

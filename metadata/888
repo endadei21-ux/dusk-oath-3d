@@ -1,0 +1,33 @@
+{
+  "name": "Dusk Oath #888 • Violet Lynx",
+  "description": "A playable silhouette duel. Win two rounds. Guard on gold to parry, then counterattack.",
+  "image": "https://endadei21-ux.github.io/dusk-oath-3d/assets/888.jpg",
+  "animation_url": "https://endadei21-ux.github.io/dusk-oath-3d/assets/888.html",
+  "attributes": [
+    {
+      "trait_type": "Fighter",
+      "value": "Violet Lynx"
+    },
+    {
+      "trait_type": "Rival",
+      "value": "Brass Raven"
+    },
+    {
+      "trait_type": "Difficulty",
+      "value": "Elite"
+    },
+    {
+      "trait_type": "Helm",
+      "value": 8
+    },
+    {
+      "trait_type": "Mantle",
+      "value": 8
+    },
+    {
+      "trait_type": "Weapon",
+      "value": 8
+    }
+  ],
+  "external_url": "https://endadei21-ux.github.io/dusk-oath-3d/assets/888.html"
+}

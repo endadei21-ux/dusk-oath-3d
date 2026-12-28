@@ -1,0 +1,33 @@
+{
+  "name": "Dusk Oath #111 • Ivory Dragon",
+  "description": "A playable silhouette duel. Win two rounds. Guard on gold to parry, then counterattack.",
+  "image": "https://endadei21-ux.github.io/dusk-oath-3d/assets/111.jpg",
+  "animation_url": "https://endadei21-ux.github.io/dusk-oath-3d/assets/111.html",
+  "attributes": [
+    {
+      "trait_type": "Fighter",
+      "value": "Ivory Dragon"
+    },
+    {
+      "trait_type": "Rival",
+      "value": "Amber Lynx"
+    },
+    {
+      "trait_type": "Difficulty",
+      "value": "Initiate"
+    },
+    {
+      "trait_type": "Helm",
+      "value": 1
+    },
+    {
+      "trait_type": "Mantle",
+      "value": 1
+    },
+    {
+      "trait_type": "Weapon",
+      "value": 1
+    }
+  ],
+  "external_url": "https://endadei21-ux.github.io/dusk-oath-3d/assets/111.html"
+}

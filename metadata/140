@@ -1,0 +1,33 @@
+{
+  "name": "Dusk Oath #140 • Silent Tiger",
+  "description": "A playable silhouette duel. Win two rounds. Guard on gold to parry, then counterattack.",
+  "image": "https://endadei21-ux.github.io/dusk-oath-3d/assets/140.jpg",
+  "animation_url": "https://endadei21-ux.github.io/dusk-oath-3d/assets/140.html",
+  "attributes": [
+    {
+      "trait_type": "Fighter",
+      "value": "Silent Tiger"
+    },
+    {
+      "trait_type": "Rival",
+      "value": "Scarlet Dragon"
+    },
+    {
+      "trait_type": "Difficulty",
+      "value": "Initiate"
+    },
+    {
+      "trait_type": "Helm",
+      "value": 0
+    },
+    {
+      "trait_type": "Mantle",
+      "value": 4
+    },
+    {
+      "trait_type": "Weapon",
+      "value": 1
+    }
+  ],
+  "external_url": "https://endadei21-ux.github.io/dusk-oath-3d/assets/140.html"
+}

@@ -1,0 +1,33 @@
+{
+  "name": "Dusk Oath #170 • Lunar Raven",
+  "description": "A playable silhouette duel. Win two rounds. Guard on gold to parry, then counterattack.",
+  "image": "https://endadei21-ux.github.io/dusk-oath-3d/assets/170.jpg",
+  "animation_url": "https://endadei21-ux.github.io/dusk-oath-3d/assets/170.html",
+  "attributes": [
+    {
+      "trait_type": "Fighter",
+      "value": "Lunar Raven"
+    },
+    {
+      "trait_type": "Rival",
+      "value": "Night Comet"
+    },
+    {
+      "trait_type": "Difficulty",
+      "value": "Initiate"
+    },
+    {
+      "trait_type": "Helm",
+      "value": 0
+    },
+    {
+      "trait_type": "Mantle",
+      "value": 7
+    },
+    {
+      "trait_type": "Weapon",
+      "value": 1
+    }
+  ],
+  "external_url": "https://endadei21-ux.github.io/dusk-oath-3d/assets/170.html"
+}

@@ -1,0 +1,33 @@
+{
+  "name": "Dusk Oath #892 • Violet Bear",
+  "description": "A playable silhouette duel. Win two rounds. Guard on gold to parry, then counterattack.",
+  "image": "https://endadei21-ux.github.io/dusk-oath-3d/assets/892.jpg",
+  "animation_url": "https://endadei21-ux.github.io/dusk-oath-3d/assets/892.html",
+  "attributes": [
+    {
+      "trait_type": "Fighter",
+      "value": "Violet Bear"
+    },
+    {
+      "trait_type": "Rival",
+      "value": "Brass Moth"
+    },
+    {
+      "trait_type": "Difficulty",
+      "value": "Elite"
+    },
+    {
+      "trait_type": "Helm",
+      "value": 2
+    },
+    {
+      "trait_type": "Mantle",
+      "value": 9
+    },
+    {
+      "trait_type": "Weapon",
+      "value": 8
+    }
+  ],
+  "external_url": "https://endadei21-ux.github.io/dusk-oath-3d/assets/892.html"
+}

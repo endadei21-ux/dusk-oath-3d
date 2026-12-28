@@ -1,0 +1,33 @@
+{
+  "name": "Dusk Oath #367 • Snow Willow",
+  "description": "A playable silhouette duel. Win two rounds. Guard on gold to parry, then counterattack.",
+  "image": "https://endadei21-ux.github.io/dusk-oath-3d/assets/367.jpg",
+  "animation_url": "https://endadei21-ux.github.io/dusk-oath-3d/assets/367.html",
+  "attributes": [
+    {
+      "trait_type": "Fighter",
+      "value": "Snow Willow"
+    },
+    {
+      "trait_type": "Rival",
+      "value": "Storm Ashen"
+    },
+    {
+      "trait_type": "Difficulty",
+      "value": "Initiate"
+    },
+    {
+      "trait_type": "Helm",
+      "value": 7
+    },
+    {
+      "trait_type": "Mantle",
+      "value": 6
+    },
+    {
+      "trait_type": "Weapon",
+      "value": 3
+    }
+  ],
+  "external_url": "https://endadei21-ux.github.io/dusk-oath-3d/assets/367.html"
+}

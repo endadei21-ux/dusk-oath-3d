@@ -1,0 +1,33 @@
+{
+  "name": "Dusk Oath #626 • Frost Viper",
+  "description": "A playable silhouette duel. Win two rounds. Guard on gold to parry, then counterattack.",
+  "image": "https://endadei21-ux.github.io/dusk-oath-3d/assets/626.jpg",
+  "animation_url": "https://endadei21-ux.github.io/dusk-oath-3d/assets/626.html",
+  "attributes": [
+    {
+      "trait_type": "Fighter",
+      "value": "Frost Viper"
+    },
+    {
+      "trait_type": "Rival",
+      "value": "Coral Thorn"
+    },
+    {
+      "trait_type": "Difficulty",
+      "value": "Initiate"
+    },
+    {
+      "trait_type": "Helm",
+      "value": 6
+    },
+    {
+      "trait_type": "Mantle",
+      "value": 2
+    },
+    {
+      "trait_type": "Weapon",
+      "value": 6
+    }
+  ],
+  "external_url": "https://endadei21-ux.github.io/dusk-oath-3d/assets/626.html"
+}

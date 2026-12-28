@@ -1,0 +1,33 @@
+{
+  "name": "Dusk Oath #362 • Snow Jackal",
+  "description": "A playable silhouette duel. Win two rounds. Guard on gold to parry, then counterattack.",
+  "image": "https://endadei21-ux.github.io/dusk-oath-3d/assets/362.jpg",
+  "animation_url": "https://endadei21-ux.github.io/dusk-oath-3d/assets/362.html",
+  "attributes": [
+    {
+      "trait_type": "Fighter",
+      "value": "Snow Jackal"
+    },
+    {
+      "trait_type": "Rival",
+      "value": "Storm Stag"
+    },
+    {
+      "trait_type": "Difficulty",
+      "value": "Initiate"
+    },
+    {
+      "trait_type": "Helm",
+      "value": 2
+    },
+    {
+      "trait_type": "Mantle",
+      "value": 6
+    },
+    {
+      "trait_type": "Weapon",
+      "value": 3
+    }
+  ],
+  "external_url": "https://endadei21-ux.github.io/dusk-oath-3d/assets/362.html"
+}

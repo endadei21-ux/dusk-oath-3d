@@ -1,0 +1,33 @@
+{
+  "name": "Dusk Oath #807 • Iron Crane",
+  "description": "A playable silhouette duel. Win two rounds. Guard on gold to parry, then counterattack.",
+  "image": "https://endadei21-ux.github.io/dusk-oath-3d/assets/807.jpg",
+  "animation_url": "https://endadei21-ux.github.io/dusk-oath-3d/assets/807.html",
+  "attributes": [
+    {
+      "trait_type": "Fighter",
+      "value": "Iron Crane"
+    },
+    {
+      "trait_type": "Rival",
+      "value": "Ivory Tide"
+    },
+    {
+      "trait_type": "Difficulty",
+      "value": "Elite"
+    },
+    {
+      "trait_type": "Helm",
+      "value": 7
+    },
+    {
+      "trait_type": "Mantle",
+      "value": 0
+    },
+    {
+      "trait_type": "Weapon",
+      "value": 8
+    }
+  ],
+  "external_url": "https://endadei21-ux.github.io/dusk-oath-3d/assets/807.html"
+}

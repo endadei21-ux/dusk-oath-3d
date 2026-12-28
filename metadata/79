@@ -1,0 +1,33 @@
+{
+  "name": "Dusk Oath #079 • Jade Comet",
+  "description": "A playable silhouette duel. Win two rounds. Guard on gold to parry, then counterattack.",
+  "image": "https://endadei21-ux.github.io/dusk-oath-3d/assets/79.jpg",
+  "animation_url": "https://endadei21-ux.github.io/dusk-oath-3d/assets/79.html",
+  "attributes": [
+    {
+      "trait_type": "Fighter",
+      "value": "Jade Comet"
+    },
+    {
+      "trait_type": "Rival",
+      "value": "Velvet Moth"
+    },
+    {
+      "trait_type": "Difficulty",
+      "value": "Initiate"
+    },
+    {
+      "trait_type": "Helm",
+      "value": 9
+    },
+    {
+      "trait_type": "Mantle",
+      "value": 7
+    },
+    {
+      "trait_type": "Weapon",
+      "value": 0
+    }
+  ],
+  "external_url": "https://endadei21-ux.github.io/dusk-oath-3d/assets/79.html"
+}

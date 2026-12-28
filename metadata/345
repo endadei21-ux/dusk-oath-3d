@@ -1,0 +1,33 @@
+{
+  "name": "Dusk Oath #345 • Snow Fang",
+  "description": "A playable silhouette duel. Win two rounds. Guard on gold to parry, then counterattack.",
+  "image": "https://endadei21-ux.github.io/dusk-oath-3d/assets/345.jpg",
+  "animation_url": "https://endadei21-ux.github.io/dusk-oath-3d/assets/345.html",
+  "attributes": [
+    {
+      "trait_type": "Fighter",
+      "value": "Snow Fang"
+    },
+    {
+      "trait_type": "Rival",
+      "value": "Storm Viper"
+    },
+    {
+      "trait_type": "Difficulty",
+      "value": "Initiate"
+    },
+    {
+      "trait_type": "Helm",
+      "value": 5
+    },
+    {
+      "trait_type": "Mantle",
+      "value": 4
+    },
+    {
+      "trait_type": "Weapon",
+      "value": 3
+    }
+  ],
+  "external_url": "https://endadei21-ux.github.io/dusk-oath-3d/assets/345.html"
+}

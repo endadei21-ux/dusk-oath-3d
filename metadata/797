@@ -1,0 +1,33 @@
+{
+  "name": "Dusk Oath #797 • Pale Heron",
+  "description": "A playable silhouette duel. Win two rounds. Guard on gold to parry, then counterattack.",
+  "image": "https://endadei21-ux.github.io/dusk-oath-3d/assets/797.jpg",
+  "animation_url": "https://endadei21-ux.github.io/dusk-oath-3d/assets/797.html",
+  "attributes": [
+    {
+      "trait_type": "Fighter",
+      "value": "Pale Heron"
+    },
+    {
+      "trait_type": "Rival",
+      "value": "Ivory Comet"
+    },
+    {
+      "trait_type": "Difficulty",
+      "value": "Elite"
+    },
+    {
+      "trait_type": "Helm",
+      "value": 7
+    },
+    {
+      "trait_type": "Mantle",
+      "value": 9
+    },
+    {
+      "trait_type": "Weapon",
+      "value": 7
+    }
+  ],
+  "external_url": "https://endadei21-ux.github.io/dusk-oath-3d/assets/797.html"
+}

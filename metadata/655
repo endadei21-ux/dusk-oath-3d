@@ -1,0 +1,33 @@
+{
+  "name": "Dusk Oath #655 • Storm Fang",
+  "description": "A playable silhouette duel. Win two rounds. Guard on gold to parry, then counterattack.",
+  "image": "https://endadei21-ux.github.io/dusk-oath-3d/assets/655.jpg",
+  "animation_url": "https://endadei21-ux.github.io/dusk-oath-3d/assets/655.html",
+  "attributes": [
+    {
+      "trait_type": "Fighter",
+      "value": "Storm Fang"
+    },
+    {
+      "trait_type": "Rival",
+      "value": "Solar Viper"
+    },
+    {
+      "trait_type": "Difficulty",
+      "value": "Initiate"
+    },
+    {
+      "trait_type": "Helm",
+      "value": 5
+    },
+    {
+      "trait_type": "Mantle",
+      "value": 5
+    },
+    {
+      "trait_type": "Weapon",
+      "value": 6
+    }
+  ],
+  "external_url": "https://endadei21-ux.github.io/dusk-oath-3d/assets/655.html"
+}

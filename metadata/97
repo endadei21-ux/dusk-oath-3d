@@ -1,0 +1,33 @@
+{
+  "name": "Dusk Oath #097 • Ivory Fang",
+  "description": "A playable silhouette duel. Win two rounds. Guard on gold to parry, then counterattack.",
+  "image": "https://endadei21-ux.github.io/dusk-oath-3d/assets/97.jpg",
+  "animation_url": "https://endadei21-ux.github.io/dusk-oath-3d/assets/97.html",
+  "attributes": [
+    {
+      "trait_type": "Fighter",
+      "value": "Ivory Fang"
+    },
+    {
+      "trait_type": "Rival",
+      "value": "Amber Viper"
+    },
+    {
+      "trait_type": "Difficulty",
+      "value": "Initiate"
+    },
+    {
+      "trait_type": "Helm",
+      "value": 7
+    },
+    {
+      "trait_type": "Mantle",
+      "value": 9
+    },
+    {
+      "trait_type": "Weapon",
+      "value": 0
+    }
+  ],
+  "external_url": "https://endadei21-ux.github.io/dusk-oath-3d/assets/97.html"
+}

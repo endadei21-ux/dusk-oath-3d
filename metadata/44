@@ -1,0 +1,33 @@
+{
+  "name": "Dusk Oath #044 • Reed Orchid",
+  "description": "A playable silhouette duel. Win two rounds. Guard on gold to parry, then counterattack.",
+  "image": "https://endadei21-ux.github.io/dusk-oath-3d/assets/44.jpg",
+  "animation_url": "https://endadei21-ux.github.io/dusk-oath-3d/assets/44.html",
+  "attributes": [
+    {
+      "trait_type": "Fighter",
+      "value": "Reed Orchid"
+    },
+    {
+      "trait_type": "Rival",
+      "value": "Snow Raven"
+    },
+    {
+      "trait_type": "Difficulty",
+      "value": "Initiate"
+    },
+    {
+      "trait_type": "Helm",
+      "value": 4
+    },
+    {
+      "trait_type": "Mantle",
+      "value": 4
+    },
+    {
+      "trait_type": "Weapon",
+      "value": 0
+    }
+  ],
+  "external_url": "https://endadei21-ux.github.io/dusk-oath-3d/assets/44.html"
+}

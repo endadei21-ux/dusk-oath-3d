@@ -1,0 +1,33 @@
+{
+  "name": "Dusk Oath #798 • Pale Stag",
+  "description": "A playable silhouette duel. Win two rounds. Guard on gold to parry, then counterattack.",
+  "image": "https://endadei21-ux.github.io/dusk-oath-3d/assets/798.jpg",
+  "animation_url": "https://endadei21-ux.github.io/dusk-oath-3d/assets/798.html",
+  "attributes": [
+    {
+      "trait_type": "Fighter",
+      "value": "Pale Stag"
+    },
+    {
+      "trait_type": "Rival",
+      "value": "Ivory Dragon"
+    },
+    {
+      "trait_type": "Difficulty",
+      "value": "Elite"
+    },
+    {
+      "trait_type": "Helm",
+      "value": 8
+    },
+    {
+      "trait_type": "Mantle",
+      "value": 9
+    },
+    {
+      "trait_type": "Weapon",
+      "value": 7
+    }
+  ],
+  "external_url": "https://endadei21-ux.github.io/dusk-oath-3d/assets/798.html"
+}

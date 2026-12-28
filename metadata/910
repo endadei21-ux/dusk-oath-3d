@@ -1,0 +1,33 @@
+{
+  "name": "Dusk Oath #910 • Azure Lion",
+  "description": "A playable silhouette duel. Win two rounds. Guard on gold to parry, then counterattack.",
+  "image": "https://endadei21-ux.github.io/dusk-oath-3d/assets/910.jpg",
+  "animation_url": "https://endadei21-ux.github.io/dusk-oath-3d/assets/910.html",
+  "attributes": [
+    {
+      "trait_type": "Fighter",
+      "value": "Azure Lion"
+    },
+    {
+      "trait_type": "Rival",
+      "value": "Dusk Viper"
+    },
+    {
+      "trait_type": "Difficulty",
+      "value": "Rare"
+    },
+    {
+      "trait_type": "Helm",
+      "value": 0
+    },
+    {
+      "trait_type": "Mantle",
+      "value": 1
+    },
+    {
+      "trait_type": "Weapon",
+      "value": 9
+    }
+  ],
+  "external_url": "https://endadei21-ux.github.io/dusk-oath-3d/assets/910.html"
+}

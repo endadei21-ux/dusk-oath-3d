@@ -1,0 +1,33 @@
+{
+  "name": "Dusk Oath #701 • Copper Moth",
+  "description": "A playable silhouette duel. Win two rounds. Guard on gold to parry, then counterattack.",
+  "image": "https://endadei21-ux.github.io/dusk-oath-3d/assets/701.jpg",
+  "animation_url": "https://endadei21-ux.github.io/dusk-oath-3d/assets/701.html",
+  "attributes": [
+    {
+      "trait_type": "Fighter",
+      "value": "Copper Moth"
+    },
+    {
+      "trait_type": "Rival",
+      "value": "Ash Serpent"
+    },
+    {
+      "trait_type": "Difficulty",
+      "value": "Elite"
+    },
+    {
+      "trait_type": "Helm",
+      "value": 1
+    },
+    {
+      "trait_type": "Mantle",
+      "value": 0
+    },
+    {
+      "trait_type": "Weapon",
+      "value": 7
+    }
+  ],
+  "external_url": "https://endadei21-ux.github.io/dusk-oath-3d/assets/701.html"
+}

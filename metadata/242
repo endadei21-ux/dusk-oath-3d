@@ -1,0 +1,33 @@
+{
+  "name": "Dusk Oath #242 • Dusk Blade",
+  "description": "A playable silhouette duel. Win two rounds. Guard on gold to parry, then counterattack.",
+  "image": "https://endadei21-ux.github.io/dusk-oath-3d/assets/242.jpg",
+  "animation_url": "https://endadei21-ux.github.io/dusk-oath-3d/assets/242.html",
+  "attributes": [
+    {
+      "trait_type": "Fighter",
+      "value": "Dusk Blade"
+    },
+    {
+      "trait_type": "Rival",
+      "value": "Stone Tide"
+    },
+    {
+      "trait_type": "Difficulty",
+      "value": "Initiate"
+    },
+    {
+      "trait_type": "Helm",
+      "value": 2
+    },
+    {
+      "trait_type": "Mantle",
+      "value": 4
+    },
+    {
+      "trait_type": "Weapon",
+      "value": 2
+    }
+  ],
+  "external_url": "https://endadei21-ux.github.io/dusk-oath-3d/assets/242.html"
+}

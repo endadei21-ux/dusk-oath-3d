@@ -1,0 +1,33 @@
+{
+  "name": "Dusk Oath #817 • Iron Lion",
+  "description": "A playable silhouette duel. Win two rounds. Guard on gold to parry, then counterattack.",
+  "image": "https://endadei21-ux.github.io/dusk-oath-3d/assets/817.jpg",
+  "animation_url": "https://endadei21-ux.github.io/dusk-oath-3d/assets/817.html",
+  "attributes": [
+    {
+      "trait_type": "Fighter",
+      "value": "Iron Lion"
+    },
+    {
+      "trait_type": "Rival",
+      "value": "Silent Viper"
+    },
+    {
+      "trait_type": "Difficulty",
+      "value": "Elite"
+    },
+    {
+      "trait_type": "Helm",
+      "value": 7
+    },
+    {
+      "trait_type": "Mantle",
+      "value": 1
+    },
+    {
+      "trait_type": "Weapon",
+      "value": 8
+    }
+  ],
+  "external_url": "https://endadei21-ux.github.io/dusk-oath-3d/assets/817.html"
+}

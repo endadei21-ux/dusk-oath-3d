@@ -1,0 +1,33 @@
+{
+  "name": "Dusk Oath #623 • Frost Hawk",
+  "description": "A playable silhouette duel. Win two rounds. Guard on gold to parry, then counterattack.",
+  "image": "https://endadei21-ux.github.io/dusk-oath-3d/assets/623.jpg",
+  "animation_url": "https://endadei21-ux.github.io/dusk-oath-3d/assets/623.html",
+  "attributes": [
+    {
+      "trait_type": "Fighter",
+      "value": "Frost Hawk"
+    },
+    {
+      "trait_type": "Rival",
+      "value": "Coral Lotus"
+    },
+    {
+      "trait_type": "Difficulty",
+      "value": "Initiate"
+    },
+    {
+      "trait_type": "Helm",
+      "value": 3
+    },
+    {
+      "trait_type": "Mantle",
+      "value": 2
+    },
+    {
+      "trait_type": "Weapon",
+      "value": 6
+    }
+  ],
+  "external_url": "https://endadei21-ux.github.io/dusk-oath-3d/assets/623.html"
+}

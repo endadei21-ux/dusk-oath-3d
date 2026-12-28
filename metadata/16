@@ -1,0 +1,33 @@
+{
+  "name": "Dusk Oath #016 • Ash Tiger",
+  "description": "A playable silhouette duel. Win two rounds. Guard on gold to parry, then counterattack.",
+  "image": "https://endadei21-ux.github.io/dusk-oath-3d/assets/16.jpg",
+  "animation_url": "https://endadei21-ux.github.io/dusk-oath-3d/assets/16.html",
+  "attributes": [
+    {
+      "trait_type": "Fighter",
+      "value": "Ash Tiger"
+    },
+    {
+      "trait_type": "Rival",
+      "value": "Hollow Dragon"
+    },
+    {
+      "trait_type": "Difficulty",
+      "value": "Initiate"
+    },
+    {
+      "trait_type": "Helm",
+      "value": 6
+    },
+    {
+      "trait_type": "Mantle",
+      "value": 1
+    },
+    {
+      "trait_type": "Weapon",
+      "value": 0
+    }
+  ],
+  "external_url": "https://endadei21-ux.github.io/dusk-oath-3d/assets/16.html"
+}

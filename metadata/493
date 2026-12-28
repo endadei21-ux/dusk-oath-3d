@@ -1,0 +1,33 @@
+{
+  "name": "Dusk Oath #493 • Night Ashen",
+  "description": "A playable silhouette duel. Win two rounds. Guard on gold to parry, then counterattack.",
+  "image": "https://endadei21-ux.github.io/dusk-oath-3d/assets/493.jpg",
+  "animation_url": "https://endadei21-ux.github.io/dusk-oath-3d/assets/493.html",
+  "attributes": [
+    {
+      "trait_type": "Fighter",
+      "value": "Night Ashen"
+    },
+    {
+      "trait_type": "Rival",
+      "value": "Pale Finch"
+    },
+    {
+      "trait_type": "Difficulty",
+      "value": "Initiate"
+    },
+    {
+      "trait_type": "Helm",
+      "value": 3
+    },
+    {
+      "trait_type": "Mantle",
+      "value": 9
+    },
+    {
+      "trait_type": "Weapon",
+      "value": 4
+    }
+  ],
+  "external_url": "https://endadei21-ux.github.io/dusk-oath-3d/assets/493.html"
+}
